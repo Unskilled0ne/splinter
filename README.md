@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/splinter`](https://github.com/Unskilled0ne/hardening-labs/tree/main/splinter) with its full history. This repository is archived.
+
 # splinter
 
 **Coverage-guided fuzzing that finds a planted memory bug and proves the fix holds — in CI.**
